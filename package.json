@@ -1,0 +1,24 @@
+{
+  "name": "flightdemo",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "bdd:test": "cucumber-js --require tests/steps/**/*.js --require tests/support/**/*.js --format json:reports/cucumber-report.json",
+    "bdd:report": "node generate-report.js",
+    "bdd:run": "npm run bdd:test && npm run bdd:report"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.5.0",
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.8",
+    "cucumber-html-reporter": "^7.2.0",
+    "playwright": "^1.57.0"
+  },
+  "dependencies": {
+    "xlsx": "^0.18.5"
+  }
+}
